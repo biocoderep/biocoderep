@@ -12,6 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bnpooja-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bnpooja)
 [![Email](https://img.shields.io/badge/Email-poojabadru%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:poojabadru@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-Code%20the%20Genome-red?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@CodetheGenome)
 
 </div>
 
